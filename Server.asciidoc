@@ -33,7 +33,7 @@ API available at link:http://localhost:8080/easyevent-rest-server/[http://localh
 
 === API
 
-link:./server/api/api.adoc[See Api Model =>]
+link:./server/api/api[See Api Model =>]
 
 === Domain
 
