@@ -3,8 +3,6 @@
 
 :sectnums:
 
-How far I am ?  link:./overview.adoc[=> Overview]
-
 == Get started
 
 The `server` folder hold the Easy event Rest API.
