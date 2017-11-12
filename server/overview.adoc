@@ -1,0 +1,40 @@
+= Easy Event REST Server
+:toc:
+
+:sectnums:
+
+=== API
+
+* **Events**
+
+.Events API
+[cols="h,^,^,^,^",options="header,footer"]
+|======================
+|                                 | GET             | PUT             | POST            | DELETE
+|/events                          | [green]#*DONE*# | x               | [green]#*DONE*# | x
+|/events/_{eventId}_              | [green]#*DONE*# | [green]#*DONE*# | x               | [green]#*DONE*#
+|/events/_{eventId}_/expenses     | [grey]#TODO#    | x               | [grey]#TODO#    | x
+|/events/_{eventId}_/participants | [grey]#TODO#    | x               | [grey]#TODO#    | x
+|======================
+
+* **Expenses**
+
+.Expenses API
+[cols="h,^,^,^,^",options="header,footer"]
+|======================
+|                                       | GET           | PUT           | POST          | DELETE
+|/expenses/_{expensesId}_               | [grey]#TODO#  | [grey]#TODO#  | x             | [grey]#TODO#
+^|?_{full}_                             | [grey]#TODO#  | [grey]#TODO#  | x             | x
+|/expenses/_{expensesId}_/contributions | [grey]#TODO#  | x             | x             | x
+|======================
+
+* **Participant**
+
+.Participant API
+[cols="h,^,^,^,^",options="header,footer"]
+|======================
+|                                               | GET           | PUT           | POST          | DELETE
+|/participants/_{participantId}_                | [grey]#TODO#  | [grey]#TODO#  | x             | [grey]#TODO#
+^|?_{full}_                                  | [grey]#TODO#  | x             | x             | x
+|/participants/_{participantId}_/contributions  | [grey]#TODO#  | x             | x             | x
+|======================

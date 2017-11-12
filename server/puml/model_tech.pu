@@ -1,0 +1,19 @@
+@startuml
+
+skinparam monochrome true
+
+title EasyEvent Technical Model
+
+
+class ModelElement {
+  + Long id
+}
+
+class "..." as other
+
+ModelElement <|-- other
+ModelElement <|-- Event
+ModelElement <|-- Expense
+ModelElement <|-- Participant
+
+@enduml

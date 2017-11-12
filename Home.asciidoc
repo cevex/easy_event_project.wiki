@@ -1,1 +1,4 @@
-*Welcome to the Easy Event Project wiki!*
+= Welcome to the Easy Event Project wiki!
+
+
+Discover the server   link:./server/index.adoc[=>]

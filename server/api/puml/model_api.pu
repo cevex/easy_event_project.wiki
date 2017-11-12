@@ -1,0 +1,70 @@
+@startuml
+
+skinparam monochrome true
+
+title EasyEvent API Model
+
+'==================================================
+'               Element
+'==================================================
+
+class Event {
+  + String title
+  + String place
+  + DateTime start
+  + DateTime end
+  + Byte[] image
+}
+
+class Participant {
+  + String username
+}
+
+class ParticipantFull {
+  + List<ContributionOfParticipant> contributionList
+}
+
+class Expense {
+  + String label
+  + DateTime date
+}
+
+class ExpenseFull {
+  + List<ContributionOfExpenses> contributionList
+}
+
+class Contribution{
+  + String amount
+}
+
+class ContributionOfParticipant {
+  + Expense expense
+}
+
+class ContributionOfExpenses {
+  + Participant participant
+}
+
+'==================================================
+'               Link
+'==================================================
+
+'Inherance
+Participant <|-- ParticipantFull
+Expense <|-- ExpenseFull
+
+Contribution <|-- ContributionOfParticipant
+Contribution <|-- ContributionOfExpenses
+
+'Association
+Event --> "*" Participant
+Event --> "*"Expense
+
+ParticipantFull --> "*" ContributionOfParticipant
+ExpenseFull --> "*" ContributionOfExpenses
+
+
+
+
+
+@enduml

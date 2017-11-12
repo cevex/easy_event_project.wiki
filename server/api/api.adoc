@@ -1,0 +1,88 @@
+= Easy Event API
+:toc:
+
+:sectnums:
+
+== Model
+
+image:./images/model_api.png[align="center"]
+
+== API
+
+[TIP]
+====
+General Rules :
+
+* For PUT et POST request, the `id` field on a resource is unusused.
+====
+
+=== Events
+
+.Events API
+[cols="h,^,^,^,^",options="header,footer"]
+|======================
+|                                 | GET           | PUT       | POST            | DELETE
+|/events                          | C<Event>      | x         | Event           | x
+|/events/_{eventId}_              | Event         | Event     | x               | void
+|/events/_{eventId}_/expenses     | C<Expense>    | x         | Expense(Full)  | x
+|/events/_{eventId}_/participants | C<Participant>| x         | Participant     | x
+|======================
+
+=== Expenses
+
+.Expenses API
+[cols="h,^,^,^,^",options="header,footer"]
+|======================
+|                                       | GET                     | PUT           | POST          | DELETE
+|/expenses/_{expensesId}_               | Expense                 | Expense       | x             | void
+^|?_{full=true}_                        | ExpenseFull             | ExpenseFull   | x             | x
+|/expenses/_{expensesId}_/contributions | ContributionOfExpenses  | x             | x             | x
+|======================
+
+=== Participant
+
+.Participant API
+[cols="h,^,^,^,^",options="header,footer"]
+|======================
+|                                               | GET                       | PUT         | POST  | DELETE
+|/participants/_{participantId}_                | Participant               | Participant | x     | void
+^|?_{full=true}_                                | ParticipantFull           | x           | x     | x
+|/participants/_{participantId}_/contributions  | ContributionOfParticipant | x           | x     | x
+|======================
+
+
+== Overwiew
+
+=== Events
+
+.Events API
+[cols="h,^,^,^,^",options="header,footer"]
+|======================
+|                                 | GET             | PUT             | POST            | DELETE
+|/events                          | [green]#*DONE*# | x               | [green]#*DONE*# | x
+|/events/_{eventId}_              | [green]#*DONE*# | [green]#*DONE*# | x               | [green]#*DONE*#
+|/events/_{eventId}_/expenses     | [green]#*DONE*#    | x            | [green]#*DONE*#    | x
+|/events/_{eventId}_/participants | [green]#*DONE*#    | x            | [green]#*DONE*#    | x
+|======================
+
+=== Expenses
+
+.Expenses API
+[cols="h,^,^,^,^",options="header,footer"]
+|======================
+|                                       | GET             | PUT             | POST | DELETE
+|/expenses/_{expensesId}_               | [green]#*DONE*# | [green]#*DONE*# | x    | [green]#*DONE*#
+^|?_{full}_                             | [grey]#TODO#    | [grey]#TODO#    | x    | x
+|/expenses/_{expensesId}_/contributions | [grey]#TODO#    | x               | x    | x
+|======================
+
+=== Participant
+
+.Participant API
+[cols="h,^,^,^,^",options="header,footer"]
+|======================
+|                                               | GET               | PUT             | POST | DELETE
+|/participants/_{participantId}_                | [green]#*DONE*#   | [green]#*DONE*# | x    | [green]#*DONE*#
+^|?_{full}_                                     | [grey]#TODO#      | x               | x    | x
+|/participants/_{participantId}_/contributions  | [grey]#TODO#      | x               | x    | x
+|======================

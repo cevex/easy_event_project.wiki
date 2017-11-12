@@ -1,0 +1,50 @@
+= Easy Event REST Server
+:toc:
+
+:sectnums:
+
+How far I am ?  link:./overview.adoc[=> Overview]
+
+== Get started
+
+The `server` folder hold the Easy event Rest API.
+
+The server is made with Spring MVC 4 Framework deploy on a Tomcat 9 application server.
+
+### Build
+
+[source, console]
+------
+mvn clean install
+------
+
+### Deploy
+
+[source, console]
+------
+./deploy/deploy-tomcat.sh
+------
+
+[TIP]
+====
+API available at link:http://localhost:8080/easyevent-rest-server/[http://localhost:8080/easyevent-rest-server/]
+====
+
+
+== Model
+
+=== API
+
+link:./api/api.adoc[See Api Model =>]
+
+=== Domain
+
+The domain model use is more straightforward :
+
+image:./images/model_domain.png[align="center"]
+
+=== Shared
+
+All domain object are tag as `ModelElement`.
+
+image:./images/model_tech.png[align="center"]
