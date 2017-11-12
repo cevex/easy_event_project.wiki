@@ -1,4 +1,3 @@
 = Welcome to the Easy Event Project wiki!
 
-
-Discover the server   link:./server/index.adoc[=>]
+link:/wiki/server/index.adoc[Discover the server =>]
